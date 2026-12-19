@@ -26,7 +26,7 @@ h2{font-size:clamp(1.9rem,6vw,3.2rem)}
 header{position:sticky;top:0;z-index:60;background:rgba(247,240,226,.92);backdrop-filter:blur(10px);
 border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;
 padding:12px var(--pad);padding-top:max(12px,env(safe-area-inset-top));
-transition:padding var(--base) var(--ease-out)}
+}
 header.compact{padding-top:7px;padding-bottom:7px}
 .logo{font-family:Georgia,serif;font-weight:800;letter-spacing:.06em;font-size:1.05rem;white-space:nowrap}
 .logo span{color:var(--orange-d)}
@@ -88,7 +88,7 @@ border:1px solid var(--line);cursor:pointer;transition:transform var(--base) var
 .cat{flex:0 0 auto;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--sage);
 background:transparent;color:var(--sage);font:inherit;font-weight:800;cursor:pointer;
 transition:all var(--fast) var(--ease-out)}
-.cat:active{transform:scale(.94)}.cat.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.cat.on{background:var(--orange);border-color:var(--orange);color:#fff}
 .menu-list{display:grid;gap:4px}
 .mi{display:flex;align-items:baseline;gap:12px;padding:13px 4px;border-bottom:1px dashed var(--line)}
 .mi b{font-size:1.02rem}.mi .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
@@ -110,7 +110,7 @@ transform:rotate(-2deg)}
 .stamp{width:46px;height:46px;border-radius:50%;border:2px dashed var(--orange);display:grid;
 place-items:center;font-size:20px;color:var(--orange-d);background:#fff}
 .stamp.filled{background:var(--orange);color:#fff;border-style:solid}
-.stamp.pop{animation:pop 450ms var(--spring) both;animation-delay:calc(var(--i)*var(--stagger))}
+.stamp.pop{animation:pop 400ms var(--spring) both;animation-delay:calc(var(--i)*var(--stagger))}
 @keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
 form{display:grid;gap:14px;margin-top:22px}
 label{font-weight:750;display:grid;gap:7px}
@@ -124,7 +124,7 @@ input.err{border-color:#c93a2e;animation:nudge var(--fast) var(--ease-std)}
 .pickup{background:var(--brown);color:var(--cream);border-radius:var(--radius);padding:24px}
 .pickup .opt{display:block;width:100%;text-align:left;margin:10px 0;background:rgba(255,255,255,.08);
 color:var(--cream);border:1.5px solid rgba(255,255,255,.25);border-radius:14px;padding:15px 18px;
-font:inherit;font-weight:750;cursor:pointer;min-height:52px;transition:all var(--fast) var(--ease-out)}
+font:inherit;font-weight:750;cursor:pointer;min-height:52px;transition:background-color var(--fast),border-color var(--fast),transform var(--fast) var(--spring)}
 .pickup .opt:active{transform:scale(.98)}.pickup .opt.on{background:var(--orange);border-color:var(--orange)}
 .faq{border-bottom:1px solid var(--line)}
 .faq button{width:100%;background:none;border:0;font:inherit;font-weight:800;text-align:left;
