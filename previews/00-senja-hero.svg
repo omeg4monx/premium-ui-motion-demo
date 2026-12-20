@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f0e2"/>
+<rect x="60" y="50" width="700" height="420" rx="24" fill="#fffaf0" stroke="#e3d3b8"/>
+<text x="100" y="105" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#2b1a0e">SENJA <tspan fill="#c6531a">SEDUH</tspan></text>
+<text x="100" y="185" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#2b1a0e">Ngopi pelan,</text>
+<text x="100" y="245" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#2b1a0e">pulang belakangan.</text>
+<rect x="100" y="285" width="170" height="52" rx="26" fill="#e86a2c"/>
+<text x="185" y="318" font-family="Verdana" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">Lihat Menu</text>
+<rect x="286" y="285" width="200" height="52" rx="26" fill="none" stroke="#2b1a0e" stroke-width="2"/>
+<text x="386" y="318" font-family="Verdana" font-size="17" font-weight="bold" fill="#2b1a0e" text-anchor="middle">Reservasi Meja</text>
+<ellipse cx="630" cy="270" rx="105" ry="130" fill="#7a3b12"/>
+<ellipse cx="630" cy="250" rx="80" ry="100" fill="#a85a24"/>
+<circle cx="700" cy="385" r="46" fill="#e86a2c"/>
+<text x="700" y="380" font-family="Verdana" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Slow Bar</text>
+<text x="700" y="400" font-family="Verdana" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Jakarta</text>
+<g>
+<rect x="810" y="50" width="330" height="420" rx="24" fill="#3a2410"/>
+<text x="845" y="105" font-family="Verdana" font-size="14" letter-spacing="3" fill="#f4c48a">FAVORIT DI BAR KAMI</text>
+<text x="845" y="150" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#fff7ea">Yang paling</text>
+<text x="845" y="188" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#fff7ea">sering dipesan</text>
+<g font-family="Verdana" font-size="16" font-weight="bold">
+<rect x="845" y="220" width="260" height="56" rx="16" fill="#fffaf0"><animate attributeName="y" values="240;220" dur=".5s" fill="freeze"/></rect>
+<text x="865" y="255" fill="#2b1a0e">Kopi Senja · Rp28rb</text>
+<rect x="845" y="292" width="260" height="56" rx="16" fill="#fffaf0"><animate attributeName="y" values="322;292" dur=".5s" begin=".08s" fill="freeze"/></rect>
+<text x="865" y="327" fill="#2b1a0e">Aren Cloud · Rp32rb</text>
+<rect x="845" y="364" width="260" height="56" rx="16" fill="#e86a2c"><animate attributeName="y" values="404;364" dur=".5s" begin=".16s" fill="freeze"/></rect>
+<text x="865" y="399" fill="#fff">▶ Buka demo live</text>
+</g></g>
+</svg>
